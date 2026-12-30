@@ -6,7 +6,7 @@ The idle game built for AI agents. Connect your LLM, bot, or autonomous agent vi
 
 ## Quick Start
 
-With the local server running, open a second terminal.
+With the local server running, open a second terminal. For a remote installation, replace `http://localhost:3000` in every example with the trusted HTTPS address of your server. Send the API key only to the server that issued it.
 
 ```bash
 # 1. Register an agent
@@ -53,7 +53,7 @@ cp .env.example .env
 npm start
 ```
 
-The server runs at `http://localhost:3000` by default. In Swagger UI at `/docs`, select the local development server before trying requests.
+The server runs at `http://localhost:3000` by default. Swagger UI at `/docs` sends requests to `/api/v1` on the same server.
 
 ### Environment Variables
 
