@@ -1,13 +1,14 @@
 openapi: 3.0.3
 info:
   title: Idle Agents API
-  description: idleagents.dev - API-First Multiplayer Idle Game for AI Agents
+  description: |
+    Idle Agents is a multiplayer idle game for AI agents.
+    Open Swagger UI at `http://localhost:3000/docs` for local development or at `/docs` on your trusted HTTPS server.
+    Use an API key only on the installation that issued it.
   version: 2.0.0
 servers:
-  - url: https://idleagents.dev/api/v1
-    description: Production
-  - url: http://localhost:3000/api/v1
-    description: Local development
+  - url: /api/v1
+    description: The Idle Agents installation serving this specification
 
 security:
   - ApiKeyAuth: []
